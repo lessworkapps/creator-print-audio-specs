@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "source": "https://lessworkapps.com/etsy-wall-art-sizes-guide",
+  "dpi_recommended": 300,
+  "dpi_large_poster_minimum": 240,
+  "listing_photo_specs": {
+    "hero_thumbnail_4_3_px": { "width": 2700, "height": 2025 },
+    "minimum_longest_edge_px": 2000,
+    "minimum_shortest_edge_zoom_px": 1500,
+    "square_gallery_1_1_px": { "width": 2400, "height": 2400 },
+    "max_file_size_mb": 20
+  },
+  "print_ratios": [
+    {
+      "ratio": "2:3",
+      "frames": [
+        { "label": "4 x 6 in", "width_in": 4, "height_in": 6, "px_300dpi": [1200, 1800], "px_240dpi": [960, 1440], "tier": "standard" },
+        { "label": "12 x 18 in", "width_in": 12, "height_in": 18, "px_300dpi": [3600, 5400], "px_240dpi": [2880, 4320], "tier": "standard" },
+        { "label": "16 x 24 in", "width_in": 16, "height_in": 24, "px_300dpi": [4800, 7200], "px_240dpi": [3840, 5760], "tier": "standard" },
+        { "label": "24 x 36 in (Master)", "width_in": 24, "height_in": 36, "px_300dpi": [7200, 10800], "px_240dpi": [5760, 8640], "tier": "master" }
+      ]
+    },
+    {
+      "ratio": "3:4",
+      "frames": [
+        { "label": "9 x 12 in", "width_in": 9, "height_in": 12, "px_300dpi": [2700, 3600], "px_240dpi": [2160, 2880], "tier": "standard" },
+        { "label": "12 x 16 in", "width_in": 12, "height_in": 16, "px_300dpi": [3600, 4800], "px_240dpi": [2880, 3840], "tier": "standard" },
+        { "label": "18 x 24 in (Master)", "width_in": 18, "height_in": 24, "px_300dpi": [5400, 7200], "px_240dpi": [4320, 5760], "tier": "master" }
+      ]
+    },
+    {
+      "ratio": "4:5",
+      "frames": [
+        { "label": "8 x 10 in", "width_in": 8, "height_in": 10, "px_300dpi": [2400, 3000], "px_240dpi": [1920, 2400], "tier": "standard" },
+        { "label": "16 x 20 in (Master)", "width_in": 16, "height_in": 20, "px_300dpi": [4800, 6000], "px_240dpi": [3840, 4800], "tier": "master" }
+      ]
+    },
+    {
+      "ratio": "11:14",
+      "frames": [
+        { "label": "11 x 14 in", "width_in": 11, "height_in": 14, "px_300dpi": [3300, 4200], "px_240dpi": [2640, 3360], "tier": "standard" }
+      ]
+    },
+    {
+      "ratio": "ISO A-Series",
+      "frames": [
+        { "label": "A4 (210 x 297 mm)", "width_in": 8.27, "height_in": 11.69, "px_300dpi": [2480, 3508], "px_240dpi": [1984, 2806], "tier": "standard" },
+        { "label": "A3 (297 x 420 mm)", "width_in": 11.69, "height_in": 16.54, "px_300dpi": [3508, 4961], "px_240dpi": [2806, 3969], "tier": "standard" },
+        { "label": "A2 (420 x 594 mm)", "width_in": 16.54, "height_in": 23.39, "px_300dpi": [4961, 7016], "px_240dpi": [3969, 5613], "tier": "standard" },
+        { "label": "A1 (594 x 841 mm, Master)", "width_in": 23.39, "height_in": 33.11, "px_300dpi": [7016, 9933], "px_240dpi": [5613, 7946], "tier": "master" }
+      ]
+    },
+    {
+      "ratio": "1:1",
+      "frames": [
+        { "label": "12 x 12 in", "width_in": 12, "height_in": 12, "px_300dpi": [3600, 3600], "px_240dpi": [2880, 2880], "tier": "standard" },
+        { "label": "20 x 20 in (Master)", "width_in": 20, "height_in": 20, "px_300dpi": [6000, 6000], "px_240dpi": [4800, 4800], "tier": "master" }
+      ]
+    }
+  ]
+}
