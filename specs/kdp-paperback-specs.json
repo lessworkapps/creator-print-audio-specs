@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "source": "https://lessworkapps.com/kdp-cover-size-calculator",
+  "dpi": 300,
+  "bleed_in": 0.125,
+  "paper_thickness_in_per_page": {
+    "white": 0.002252,
+    "cream": 0.0025,
+    "color_standard": 0.002252,
+    "color_premium": 0.002347
+  },
+  "minimum_spine_text_pages": 79,
+  "spine_safe_margin_each_side_in": 0.0625,
+  "common_trim_sizes_in": [
+    { "key": "5x8", "width_in": 5.0, "height_in": 8.0 },
+    { "key": "5.5x8.5", "width_in": 5.5, "height_in": 8.5 },
+    { "key": "6x9", "width_in": 6.0, "height_in": 9.0 },
+    { "key": "7x10", "width_in": 7.0, "height_in": 10.0 },
+    { "key": "8x10", "width_in": 8.0, "height_in": 10.0 },
+    { "key": "8.5x11", "width_in": 8.5, "height_in": 11.0 }
+  ],
+  "inside_gutter_tiers": [
+    { "min_pages": 24, "max_pages": 150, "inside_margin_no_bleed_in": 0.375, "outside_min_no_bleed_in": 0.25 },
+    { "min_pages": 151, "max_pages": 300, "inside_margin_no_bleed_in": 0.5, "outside_min_no_bleed_in": 0.25 },
+    { "min_pages": 301, "max_pages": 500, "inside_margin_no_bleed_in": 0.625, "outside_min_no_bleed_in": 0.25 },
+    { "min_pages": 501, "max_pages": 700, "inside_margin_no_bleed_in": 0.75, "outside_min_no_bleed_in": 0.25 },
+    { "min_pages": 701, "max_pages": 828, "inside_margin_no_bleed_in": 0.875, "outside_min_no_bleed_in": 0.25 }
+  ]
+}
