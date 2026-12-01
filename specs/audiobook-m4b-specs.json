@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "source": "https://lessworkapps.com/audiobook-length-bitrate-calculator",
+  "narration_words_per_hour": {
+    "acx_standard": 9300,
+    "deliberate_literary": 8500,
+    "brisk_non_fiction": 10500
+  },
+  "playback_speed_multipliers": [0.75, 1.0, 1.25, 1.5, 1.75, 2.0, 2.5],
+  "m4b_aac_bitrates_kbps": [
+    { "kbps": 64, "channels": "mono", "sample_rate_hz": 44100, "use_case": "Apple Books & spoken-word standard" },
+    { "kbps": 96, "channels": "mono_or_stereo", "sample_rate_hz": 44100, "use_case": "Balanced multi-voice & subtle ambience" },
+    { "kbps": 128, "channels": "stereo", "sample_rate_hz": 44100, "use_case": "Full-cast audio dramas & music" }
+  ],
+  "source_mp3_comparison_kbps": [128, 192, 256, 320],
+  "temp_pcm_workspace_mib_per_hour": {
+    "mono_16bit_44_1khz": 303,
+    "stereo_16bit_44_1khz": 606
+  },
+  "m4b_tag_mapping": {
+    "book_title": "title",
+    "author": "artist",
+    "narrator": "composer",
+    "series": "grouping"
+  }
+}
