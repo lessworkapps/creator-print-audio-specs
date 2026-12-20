@@ -80,6 +80,43 @@ export function calcAudiobook({
   };
 }
 
+export function calcStitch({
+  widthStitches = 140,
+  heightStitches = 140,
+  fabricId = 'aida-14',
+  strands = 2,
+  stitchCount = null,
+} = {}) {
+  const specs = loadSpec('dmc-cross-stitch-specs.json');
+  const fabric = specs.fabrics.find((f) => f.id === fabricId);
+  if (!fabric) throw new Error(`Unknown fabricId: ${fabricId}`);
+
+  const eff = fabric.effective_stitches_per_inch;
+  const margin = specs.framing_margin_each_side_in;
+  const finishedWidthIn = Number((widthStitches / eff).toFixed(2));
+  const finishedHeightIn = Number((heightStitches / eff).toFixed(2));
+  const cutWidthIn = Number((finishedWidthIn + margin * 2).toFixed(2));
+  const cutHeightIn = Number((finishedHeightIn + margin * 2).toFixed(2));
+  const totalStitches = stitchCount != null ? Math.round(stitchCount) : Math.round(widthStitches * heightStitches);
+  const key = Number(strands) === 3 ? '3_strand' : '2_strand';
+  const perSkein = fabric.approx_stitches_per_skein[key];
+  const estimatedSkeins = Math.max(1, Math.ceil((totalStitches * 1.15) / perSkein));
+
+  return {
+    fabricId,
+    effectiveStitchesPerIn: eff,
+    finishedWidthIn,
+    finishedHeightIn,
+    finishedWidthCm: Number((finishedWidthIn * 2.54).toFixed(1)),
+    finishedHeightCm: Number((finishedHeightIn * 2.54).toFixed(1)),
+    cutWidthIn,
+    cutHeightIn,
+    strands: Number(strands) === 3 ? 3 : 2,
+    totalStitches,
+    estimatedSkeinsWith15PctBuffer: estimatedSkeins,
+  };
+}
+
 function parseFlags(args) {
   const out = {};
   for (let i = 0; i < args.length; i += 2) {
@@ -99,7 +136,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToP
     console.log(JSON.stringify(calcEtsyDpi(opts), null, 2));
   } else if (cmd === 'audiobook') {
     console.log(JSON.stringify(calcAudiobook(opts), null, 2));
+  } else if (cmd === 'stitch') {
+    console.log(JSON.stringify(calcStitch(opts), null, 2));
   } else {
-    console.log('Usage:\n  node scripts/calc.mjs kdp --trimWidthIn 6 --trimHeightIn 9 --pageCount 180 --paperType white\n  node scripts/calc.mjs etsy --widthPx 4800 --heightPx 7200 --frameWidthIn 16 --frameHeightIn 24\n  node scripts/calc.mjs audiobook --totalMinutes 630 --m4bKbps 64 --sourceMp3Kbps 192 --speed 1.5');
+    console.log('Usage:\n  node scripts/calc.mjs kdp --trimWidthIn 6 --trimHeightIn 9 --pageCount 180 --paperType white\n  node scripts/calc.mjs etsy --widthPx 4800 --heightPx 7200 --frameWidthIn 16 --frameHeightIn 24\n  node scripts/calc.mjs audiobook --totalMinutes 630 --m4bKbps 64 --sourceMp3Kbps 192 --speed 1.5\n  node scripts/calc.mjs stitch --widthStitches 140 --heightStitches 140 --fabricId aida-14 --strands 2');
   }
 }
