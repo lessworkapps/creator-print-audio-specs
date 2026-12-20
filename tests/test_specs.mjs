@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { calcAudiobook, calcEtsyDpi, calcKdpCover } from '../scripts/calc.mjs';
+import { calcAudiobook, calcEtsyDpi, calcKdpCover, calcStitch } from '../scripts/calc.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SPECS_DIR = path.resolve(__dirname, '..', 'specs');
@@ -35,4 +35,14 @@ const ab = calcAudiobook({ totalMinutes: 630, m4bKbps: 64, sourceMp3Kbps: 192, s
 assert.equal(ab.adjustedMinutes, 420);
 assert.equal(ab.savingsPct, 67);
 
-console.log('ALL_SPEC_TESTS_PASSED', { kdp: kdp.fullCoverWidthPx300 + 'x' + kdp.fullCoverHeightPx300, etsyDpi: etsy.effectiveDpi, abSavingsPct: ab.savingsPct });
+const stitchSpec = JSON.parse(readFileSync(path.join(SPECS_DIR, 'dmc-cross-stitch-specs.json'), 'utf8'));
+assert.equal(stitchSpec.dmc_skein.length_meters, 8.0);
+assert.equal(stitchSpec.fabrics.length, 8);
+assert.equal(stitchSpec.perler_pegboards.length, 2);
+
+const st = calcStitch({ widthStitches: 140, heightStitches: 140, fabricId: 'aida-14', strands: 2 });
+assert.equal(st.finishedWidthIn, 10);
+assert.equal(st.cutWidthIn, 16);
+assert.equal(st.estimatedSkeinsWith15PctBuffer, 13);
+
+console.log('ALL_SPEC_TESTS_PASSED', { kdp: kdp.fullCoverWidthPx300 + 'x' + kdp.fullCoverHeightPx300, etsyDpi: etsy.effectiveDpi, abSavingsPct: ab.savingsPct, stitchCutIn: st.cutWidthIn + 'x' + st.cutHeightIn });
