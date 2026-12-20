@@ -1,0 +1,126 @@
+{
+  "spec_version": "1.0.0",
+  "description": "Standard Aida/Evenweave cross-stitch fabric counts, DMC 6-strand cotton skein yardage and stitch yield estimates, framing allowances, and Perler bead pegboard specs.",
+  "dmc_skein": {
+    "strands_per_skein": 6,
+    "length_meters": 8.0,
+    "length_yards": 8.7
+  },
+  "framing_margin_each_side_in": 3.0,
+  "fabrics": [
+    {
+      "id": "aida-11",
+      "label": "11-Count Aida",
+      "type": "aida",
+      "threads_per_inch": 11,
+      "effective_stitches_per_inch": 11,
+      "recommended_strands": 3,
+      "approx_stitches_per_skein": {
+        "2_strand": 1500,
+        "3_strand": 1000
+      }
+    },
+    {
+      "id": "aida-14",
+      "label": "14-Count Aida",
+      "type": "aida",
+      "threads_per_inch": 14,
+      "effective_stitches_per_inch": 14,
+      "recommended_strands": 2,
+      "approx_stitches_per_skein": {
+        "2_strand": 1800,
+        "3_strand": 1200
+      }
+    },
+    {
+      "id": "aida-16",
+      "label": "16-Count Aida",
+      "type": "aida",
+      "threads_per_inch": 16,
+      "effective_stitches_per_inch": 16,
+      "recommended_strands": 2,
+      "approx_stitches_per_skein": {
+        "2_strand": 2000,
+        "3_strand": 1350
+      }
+    },
+    {
+      "id": "aida-18",
+      "label": "18-Count Aida",
+      "type": "aida",
+      "threads_per_inch": 18,
+      "effective_stitches_per_inch": 18,
+      "recommended_strands": 2,
+      "approx_stitches_per_skein": {
+        "2_strand": 2200,
+        "3_strand": 1450
+      }
+    },
+    {
+      "id": "aida-22",
+      "label": "22-Count Hardanger / Aida",
+      "type": "aida",
+      "threads_per_inch": 22,
+      "effective_stitches_per_inch": 22,
+      "recommended_strands": 1,
+      "approx_stitches_per_skein": {
+        "2_strand": 2500,
+        "3_strand": 1650
+      }
+    },
+    {
+      "id": "evenweave-25-over-2",
+      "label": "25-Count Evenweave (over 2)",
+      "type": "evenweave",
+      "threads_per_inch": 25,
+      "effective_stitches_per_inch": 12.5,
+      "recommended_strands": 2,
+      "approx_stitches_per_skein": {
+        "2_strand": 1650,
+        "3_strand": 1100
+      }
+    },
+    {
+      "id": "evenweave-28-over-2",
+      "label": "28-Count Evenweave (over 2)",
+      "type": "evenweave",
+      "threads_per_inch": 28,
+      "effective_stitches_per_inch": 14,
+      "recommended_strands": 2,
+      "approx_stitches_per_skein": {
+        "2_strand": 1800,
+        "3_strand": 1200
+      }
+    },
+    {
+      "id": "evenweave-32-over-2",
+      "label": "32-Count Linen / Evenweave (over 2)",
+      "type": "evenweave",
+      "threads_per_inch": 32,
+      "effective_stitches_per_inch": 16,
+      "recommended_strands": 2,
+      "approx_stitches_per_skein": {
+        "2_strand": 2000,
+        "3_strand": 1350
+      }
+    }
+  ],
+  "perler_pegboards": [
+    {
+      "id": "standard-5mm",
+      "label": "Standard Midi Perler (5 mm)",
+      "bead_diameter_mm": 5.0,
+      "pegs_width": 29,
+      "pegs_height": 29,
+      "board_size_in": 5.7
+    },
+    {
+      "id": "mini-2.6mm",
+      "label": "Mini Perler (2.6 mm)",
+      "bead_diameter_mm": 2.6,
+      "pegs_width": 28,
+      "pegs_height": 28,
+      "board_size_in": 2.9
+    }
+  ]
+}
