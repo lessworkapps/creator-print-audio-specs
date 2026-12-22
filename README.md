@@ -15,6 +15,7 @@ Machine-readable JSON specifications, concise markdown cheat sheets, and a zero-
   - [Amazon KDP Cover, Spine & Gutter Margin Cheat Sheet](docs/kdp-cover-spine-margins-cheat-sheet.md)
   - [Audiobook Length, Bitrate & M4B Cheat Sheet](docs/audiobook-m4b-bitrate-cheat-sheet.md)
   - [DMC Cross-Stitch Fabric Size, Floss Skein & Perler Bead Cheat Sheet](docs/dmc-cross-stitch-fabric-skein-cheat-sheet.md)
+  - [Bank Statement Import Format Cheat Sheet (.qbo / .ofx / Xero CSV)](docs/bank-statement-ofx-qbo-cheat-sheet.md)
 - `scripts/calc.mjs` — Zero-dependency Node ESM calculator & CLI.
 
 ---
@@ -53,9 +54,11 @@ If you prefer visual sliders, drag-and-drop image pixel reading, or live canvas 
 | Preview Etsy 4:3 search vs 1:1 mobile crops | [Etsy Listing Image Crop Checker](https://lessworkapps.com/etsy-listing-image-crop-checker) | [FrameMockup Studio](https://lessworkapps.com/framemockup) |
 | Calculate KDP spine width & cover pixels | [KDP Cover Size Calculator](https://lessworkapps.com/kdp-cover-size-calculator) | [PuzzlePack Studio](https://lessworkapps.com/puzzlepack) |
 | Generate free KDP Sudoku practice pages | [Free KDP Sudoku Generator](https://lessworkapps.com/free-kdp-sudoku-generator) | [PuzzlePack Studio](https://lessworkapps.com/puzzlepack) |
-| Estimate audiobook speed & M4B size | [Audiobook Length & M4B Calculator](https://lessworkapps.com/audiobook-length-bitrate-calculator) | [Audiobook Organizer](https://lessworkapps.com/) |
+| Estimate audiobook speed & M4B size | [Audiobook Length & M4B Calculator](https://lessworkapps.com/audiobook-length-bitrate-calculator) | [Audiobook Organizer](https://lessworkapps.com/audiobook) |
 | Size cross-stitch fabric & DMC floss skeins | [DMC Cross-Stitch Floss Calculator](https://lessworkapps.com/dmc-cross-stitch-floss-skein-calculator) | [StitchGrid Studio](https://lessworkapps.com/stitchgrid) |
 | Remove confetti stitches from photo patterns | [Confetti Stitch Cleanup Guide](https://lessworkapps.com/remove-confetti-stitches-cross-stitch-pattern) | [StitchGrid Studio](https://lessworkapps.com/stitchgrid) |
+| Convert bank statement PDFs to Excel/QBO offline | [Bank Statement PDF to Excel Guide](https://lessworkapps.com/bank-statement-pdf-to-excel-offline) | [StatementSheet Studio](https://lessworkapps.com/statementsheet) |
+| Merge, split & compress PDFs offline on Windows | [Merge PDF Offline Guide](https://lessworkapps.com/merge-pdf-offline-windows) | [LocalPDF Studio](https://lessworkapps.com/localpdf) |
 
 ---
 
