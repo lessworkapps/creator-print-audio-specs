@@ -72,8 +72,10 @@ Flag any row returning `"CHECK"` against the rendered source PDF page before imp
 
 ---
 
-## Related Local-First Windows Utilities
+## Related Local-First Utilities
 
-- **[StatementSheet Studio](https://lessworkapps.com/statementsheet)** — Offline bank statement PDF to Excel (`.xlsx`), CSV, QuickBooks `.qbo`, OFX & Xero converter with live balance checks and built-in Windows OCR.
+- **[StatementSheet Web Studio (Zero-Upload Browser App)](https://lessworkapps.com/statementsheet-web)** — Convert bank & credit card statement PDFs to formula-backed Excel (`.xlsx`), CSV, QuickBooks `.qbo`, OFX & Xero right in your browser on Mac, Windows & Chromebook.
+- **[StatementSheet Studio (Windows Desktop)](https://lessworkapps.com/statementsheet)** — Offline bank statement PDF converter with live balance checks and built-in Windows OCR for scanned PDFs.
+- **[RedactPDF Web Studio](https://lessworkapps.com/redactpdf-web)** — Permanently burn out SSNs, EINs, and account numbers from statements before sharing (zero uploads).
 - **[LocalPDF Studio](https://lessworkapps.com/localpdf)** — Offline PDF merge, split, compress, PDF-to-image, and AES-256 encryption/metadata scrubbing for Windows 10/11.
 - Guides: [Bank Statement PDF to Excel Offline](https://lessworkapps.com/bank-statement-pdf-to-excel-offline) · [PDF to QuickBooks (.qbo)](https://lessworkapps.com/convert-pdf-bank-statement-to-qbo-quickbooks) · [Merge PDFs Offline on Windows](https://lessworkapps.com/merge-pdf-offline-windows)

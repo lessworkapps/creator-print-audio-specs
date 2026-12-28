@@ -32,4 +32,4 @@ Machine-readable source: [`specs/audiobook-m4b-specs.json`](../specs/audiobook-m
 ## Free Tools & Guides
 - [Free Audiobook Length, Speed & M4B Bitrate Calculator](https://lessworkapps.com/audiobook-length-bitrate-calculator)
 - [How to Merge MP3 Files into One M4B with Chapters (Windows)](https://lessworkapps.com/merge-mp3-to-m4b)
-- [Audiobook Organizer (Windows)](https://lessworkapps.com/)
+- [Audiobook Organizer (Windows 10/11)](https://lessworkapps.com/audiobook) · [Microsoft Store (`9NF51V97PZM8`)](https://apps.microsoft.com/detail/9NF51V97PZM8)

@@ -16,6 +16,7 @@ Machine-readable JSON specifications, concise markdown cheat sheets, and a zero-
   - [Audiobook Length, Bitrate & M4B Cheat Sheet](docs/audiobook-m4b-bitrate-cheat-sheet.md)
   - [DMC Cross-Stitch Fabric Size, Floss Skein & Perler Bead Cheat Sheet](docs/dmc-cross-stitch-fabric-skein-cheat-sheet.md)
   - [Bank Statement Import Format Cheat Sheet (.qbo / .ofx / Xero CSV)](docs/bank-statement-ofx-qbo-cheat-sheet.md)
+  - [True Burned-In PDF Redaction & Verification Cheat Sheet](docs/pdf-true-redaction-verification-cheat-sheet.md)
 - `scripts/calc.mjs` — Zero-dependency Node ESM calculator & CLI.
 
 ---
@@ -57,7 +58,8 @@ If you prefer visual sliders, drag-and-drop image pixel reading, or live canvas 
 | Estimate audiobook speed & M4B size | [Audiobook Length & M4B Calculator](https://lessworkapps.com/audiobook-length-bitrate-calculator) | [Audiobook Organizer](https://lessworkapps.com/audiobook) |
 | Size cross-stitch fabric & DMC floss skeins | [DMC Cross-Stitch Floss Calculator](https://lessworkapps.com/dmc-cross-stitch-floss-skein-calculator) | [StitchGrid Studio](https://lessworkapps.com/stitchgrid) |
 | Remove confetti stitches from photo patterns | [Confetti Stitch Cleanup Guide](https://lessworkapps.com/remove-confetti-stitches-cross-stitch-pattern) | [StitchGrid Studio](https://lessworkapps.com/stitchgrid) |
-| Convert bank statement PDFs to Excel/QBO offline | [Bank Statement PDF to Excel Guide](https://lessworkapps.com/bank-statement-pdf-to-excel-offline) | [StatementSheet Studio](https://lessworkapps.com/statementsheet) |
+| Convert bank statement PDFs to Excel/QBO (zero upload) | [StatementSheet Web Studio](https://lessworkapps.com/statementsheet-web) | [StatementSheet Desktop](https://lessworkapps.com/statementsheet) |
+| Permanently redact PDFs in browser (zero upload) | [RedactPDF Web Studio](https://lessworkapps.com/redactpdf-web) | [RedactPDF Desktop](https://lessworkapps.com/redactpdf) |
 | Merge, split & compress PDFs offline on Windows | [Merge PDF Offline Guide](https://lessworkapps.com/merge-pdf-offline-windows) | [LocalPDF Studio](https://lessworkapps.com/localpdf) |
 
 ---
