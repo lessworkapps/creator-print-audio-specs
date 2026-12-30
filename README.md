@@ -74,7 +74,7 @@ See [`winget-manifests/README.md`](winget-manifests/README.md) for direct MSI/ZI
 
 | Extension | Purpose | Store Listings |
 | :--- | :--- | :--- |
-| **StaticQR — Offline SVG & Wi-Fi QR** | Instant active-tab & Wi-Fi QR codes as pure SVG / 1024px PNG | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/staticqr-svg-qr-generator/) · [Web Studio](https://qr.lessworkapps.com/) |
+| **StaticQR — Offline SVG & Wi-Fi QR** | Instant active-tab & Wi-Fi QR codes as pure SVG / 1024px PNG | [Edge](https://microsoftedge.microsoft.com/addons/detail/lpnjeclpfoplniigaoddfihgfffpkbok) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/staticqr-svg-qr-generator/) · [Web Studio](https://qr.lessworkapps.com/) |
 | **ChatPrint Export** | Save ChatGPT/Claude/Gemini/DeepSeek to clean PDF & Markdown | [Edge](https://microsoftedge.microsoft.com/addons/detail/cicemeajmkeaeajhkjgjnlgpilfeppgj) · [Firefox](https://addons.mozilla.org/addon/chatprint-export/) |
 | **TableSnap** | Export HTML & ARIA web tables to real Excel (`.xlsx`) & CSV | [Edge](https://microsoftedge.microsoft.com/addons/detail/pchgkammcmlfhhkedgkjpjcjhejoifnd) · [Firefox](https://addons.mozilla.org/addon/tablesnap-excel-csv/) |
 | **SnapBatch** | Bulk image/SVG downloader & local WebP→PNG/JPG ZIP packer | [Edge](https://microsoftedge.microsoft.com/addons/detail/akigbdmbmpkbmkgookflofkfleneecnj) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/snapbatch-image-downloader/) |
