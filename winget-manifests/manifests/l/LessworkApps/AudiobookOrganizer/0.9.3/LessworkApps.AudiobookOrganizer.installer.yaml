@@ -1,0 +1,16 @@
+PackageIdentifier: LessworkApps.AudiobookOrganizer
+PackageVersion: 0.9.3
+Platform:
+  - Windows.Desktop
+MinimumOSVersion: 10.0.19041.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: AudiobookOrganizer\AudiobookOrganizer.exe
+    PortableCommandAlias: audiobook-organizer
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://downloads.lessworkapps.com/AudiobookOrganizer-0.9.3-portable-x64.zip
+    InstallerSha256: B514DAED51D7C523AD73EE76770262D02667634DF2476AA6F56A7C0497E9646A
+ManifestType: installer
+ManifestVersion: 1.6.0

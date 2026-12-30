@@ -1,0 +1,40 @@
+{
+  "standard": "ISO/IEC 18004",
+  "recommended_quiet_zone_modules": 4,
+  "scan_distance_ratio": 10,
+  "minimum_print_cm": 2.0,
+  "minimum_print_in": 0.79,
+  "error_correction_levels": {
+    "L": { "recovery_pct": 7, "recommended_for": "Large clean prints without logos" },
+    "M": { "recovery_pct": 15, "recommended_for": "Default URLs, Wi-Fi cards & packaging" },
+    "Q": { "recovery_pct": 25, "recommended_for": "Industrial labels & textured cardstock" },
+    "H": { "recovery_pct": 30, "recommended_for": "Center brand logos & monogram cutouts" }
+  },
+  "logo_size_multiplier": 1.2,
+  "label_templates": [
+    {
+      "id": "avery_5160",
+      "name": "Avery 5160 Compatible",
+      "paper": "US Letter (8.5x11 in)",
+      "columns": 3,
+      "rows": 10,
+      "labels_per_page": 30
+    },
+    {
+      "id": "square_2x2",
+      "name": "2x2 in Square Packaging Stickers",
+      "paper": "US Letter (8.5x11 in)",
+      "columns": 3,
+      "rows": 4,
+      "labels_per_page": 12
+    },
+    {
+      "id": "a4_24",
+      "name": "A4 Retail Grid",
+      "paper": "A4 (210x297 mm)",
+      "columns": 3,
+      "rows": 8,
+      "labels_per_page": 24
+    }
+  ]
+}

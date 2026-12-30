@@ -1,0 +1,26 @@
+PackageIdentifier: LessworkApps.AudiobookOrganizer
+PackageVersion: 0.9.3
+PackageLocale: en-US
+Publisher: Lesswork Apps
+PublisherUrl: https://lessworkapps.com/
+PublisherSupportUrl: https://lessworkapps.com/contact
+PrivacyUrl: https://lessworkapps.com/privacy
+PackageName: Audiobook Organizer
+PackageUrl: https://lessworkapps.com/audiobook
+License: Proprietary (Free up to 30 min; $9.99 one-time Pro)
+LicenseUrl: https://lessworkapps.com/terms
+ShortDescription: Offline MP3, FLAC, M4A & WAV to chaptered M4B audiobook maker for Windows 10/11.
+Description: >-
+  Audiobook Organizer turns folders of DRM-free MP3, FLAC, M4A, and WAV files into
+  a single chaptered .m4b audiobook with embedded cover art, narrator, and series tags
+  locally on Windows — compatible with Apple Books, Audiobookshelf, Plex, and Android
+  players. No Python, FFmpeg setup, or cloud uploads required.
+Tags:
+  - audiobook
+  - m4b
+  - mp3-to-m4b
+  - chapters
+  - audiobookshelf
+  - offline
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

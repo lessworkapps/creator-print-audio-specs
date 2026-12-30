@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { calcAudiobook, calcEtsyDpi, calcKdpCover, calcStitch } from '../scripts/calc.mjs';
+import { calcAudiobook, calcEtsyDpi, calcKdpCover, calcQrPrint, calcStitch } from '../scripts/calc.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SPECS_DIR = path.resolve(__dirname, '..', 'specs');
@@ -45,4 +45,12 @@ assert.equal(st.finishedWidthIn, 10);
 assert.equal(st.cutWidthIn, 16);
 assert.equal(st.estimatedSkeinsWith15PctBuffer, 13);
 
-console.log('ALL_SPEC_TESTS_PASSED', { kdp: kdp.fullCoverWidthPx300 + 'x' + kdp.fullCoverHeightPx300, etsyDpi: etsy.effectiveDpi, abSavingsPct: ab.savingsPct, stitchCutIn: st.cutWidthIn + 'x' + st.cutHeightIn });
+const qrSpec = JSON.parse(readFileSync(path.join(SPECS_DIR, 'qr-code-print-specs.json'), 'utf8'));
+assert.equal(qrSpec.recommended_quiet_zone_modules, 4);
+assert.equal(qrSpec.label_templates.length, 3);
+const qr = calcQrPrint({ scanDistanceCm: 30, dpi: 300, hasCenterLogo: true });
+assert.equal(qr.recommendedEcc, 'H');
+assert.equal(qr.recommendedWidthCm, 3.6);
+assert.equal(qr.minPixelsAtDpi, 426);
+
+console.log('ALL_SPEC_TESTS_PASSED', { kdp: kdp.fullCoverWidthPx300 + 'x' + kdp.fullCoverHeightPx300, etsyDpi: etsy.effectiveDpi, abSavingsPct: ab.savingsPct, stitchCutIn: st.cutWidthIn + 'x' + st.cutHeightIn, qrMinPx: qr.minPixelsAtDpi });

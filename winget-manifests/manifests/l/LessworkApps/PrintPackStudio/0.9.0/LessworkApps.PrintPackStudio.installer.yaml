@@ -1,0 +1,18 @@
+PackageIdentifier: LessworkApps.PrintPackStudio
+PackageVersion: 0.9.0
+Platform:
+  - Windows.Desktop
+MinimumOSVersion: 10.0.19041.0
+InstallerType: msi
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://printpack-downloads.lessworkapps.com/PrintPackStudio-0.9.0-x64.msi
+    InstallerSha256: 7D50C737788268E57A8726B08B1272721F30981CA65DAB51C42BA8922A2FAB46
+    ProductCode: '{95609E3F-0DE8-5D6E-83AB-EF69D1C8E761}'
+    AppsAndFeaturesEntries:
+      - DisplayName: PrintPack Studio
+        ProductCode: '{95609E3F-0DE8-5D6E-83AB-EF69D1C8E761}'
+        UpgradeCode: '{2D7C6A6E-6E63-4B21-9A0C-4A4E9D68A120}'
+ManifestType: installer
+ManifestVersion: 1.6.0

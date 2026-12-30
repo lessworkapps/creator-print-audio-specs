@@ -117,6 +117,32 @@ export function calcStitch({
   };
 }
 
+export function calcQrPrint({
+  scanDistanceCm = 30,
+  dpi = 300,
+  ecc = 'M',
+  hasCenterLogo = false,
+} = {}) {
+  const specs = loadSpec('qr-code-print-specs.json');
+  const withLogo = hasCenterLogo === true || hasCenterLogo === 'true' || hasCenterLogo === 1;
+  const recommendedEcc = withLogo ? 'H' : (specs.error_correction_levels[ecc] ? ecc : 'M');
+  const baseCm = Math.max(specs.minimum_print_cm, Number(scanDistanceCm) / specs.scan_distance_ratio);
+  const multiplier = withLogo ? specs.logo_size_multiplier : 1.0;
+  const recommendedCm = Number((baseCm * multiplier).toFixed(2));
+  const recommendedIn = Number((recommendedCm / 2.54).toFixed(2));
+  const minPixels = Math.ceil(recommendedIn * Number(dpi || 300));
+  return {
+    scanDistanceCm: Number(scanDistanceCm),
+    dpi: Number(dpi || 300),
+    recommendedEcc,
+    quietZoneModules: specs.recommended_quiet_zone_modules,
+    recommendedWidthCm: recommendedCm,
+    recommendedWidthIn: recommendedIn,
+    minPixelsAtDpi: minPixels,
+    vectorSvgRecommended: true,
+  };
+}
+
 function parseFlags(args) {
   const out = {};
   for (let i = 0; i < args.length; i += 2) {
@@ -138,7 +164,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToP
     console.log(JSON.stringify(calcAudiobook(opts), null, 2));
   } else if (cmd === 'stitch') {
     console.log(JSON.stringify(calcStitch(opts), null, 2));
+  } else if (cmd === 'qr') {
+    console.log(JSON.stringify(calcQrPrint(opts), null, 2));
   } else {
-    console.log('Usage:\n  node scripts/calc.mjs kdp --trimWidthIn 6 --trimHeightIn 9 --pageCount 180 --paperType white\n  node scripts/calc.mjs etsy --widthPx 4800 --heightPx 7200 --frameWidthIn 16 --frameHeightIn 24\n  node scripts/calc.mjs audiobook --totalMinutes 630 --m4bKbps 64 --sourceMp3Kbps 192 --speed 1.5\n  node scripts/calc.mjs stitch --widthStitches 140 --heightStitches 140 --fabricId aida-14 --strands 2');
+    console.log('Usage:\n  node scripts/calc.mjs kdp --trimWidthIn 6 --trimHeightIn 9 --pageCount 180 --paperType white\n  node scripts/calc.mjs etsy --widthPx 4800 --heightPx 7200 --frameWidthIn 16 --frameHeightIn 24\n  node scripts/calc.mjs audiobook --totalMinutes 630 --m4bKbps 64 --sourceMp3Kbps 192 --speed 1.5\n  node scripts/calc.mjs stitch --widthStitches 140 --heightStitches 140 --fabricId aida-14 --strands 2\n  node scripts/calc.mjs qr --scanDistanceCm 30 --dpi 300 --hasCenterLogo true');
   }
 }

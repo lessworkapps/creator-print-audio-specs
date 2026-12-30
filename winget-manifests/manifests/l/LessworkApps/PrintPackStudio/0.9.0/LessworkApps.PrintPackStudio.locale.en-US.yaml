@@ -1,0 +1,26 @@
+PackageIdentifier: LessworkApps.PrintPackStudio
+PackageVersion: 0.9.0
+PackageLocale: en-US
+Publisher: Lesswork Apps
+PublisherUrl: https://lessworkapps.com/
+PublisherSupportUrl: https://lessworkapps.com/contact
+PrivacyUrl: https://lessworkapps.com/privacy
+PackageName: PrintPack Studio
+PackageUrl: https://lessworkapps.com/printpack
+License: Proprietary (Free 2:3 ratio; $9.99 one-time Pro)
+LicenseUrl: https://lessworkapps.com/terms
+ShortDescription: Resize 1 artwork into all 6 Etsy 300 DPI printable wall art ratios & under-20 MB ZIPs offline.
+Description: >-
+  PrintPack Studio turns one high-resolution artwork into 30+ sharp 300 DPI printable
+  wall art files across all 6 standard Etsy ratios (2:3, 3:4, 4:5, 11x14, ISO A-series,
+  and 1:1) with live framing, gallery matte borders, buyer Size Guide PDF, and automatic
+  under-20 MB Etsy ZIP splitting — 100% offline on Windows.
+Tags:
+  - etsy
+  - print-on-demand
+  - wall-art
+  - 300-dpi
+  - batch-resize
+  - offline
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
