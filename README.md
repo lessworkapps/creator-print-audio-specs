@@ -78,8 +78,8 @@ See [`winget-manifests/README.md`](winget-manifests/README.md) for direct MSI/ZI
 | **ChatPrint Export** | Save ChatGPT/Claude/Gemini/DeepSeek to clean PDF & Markdown | [Edge](https://microsoftedge.microsoft.com/addons/detail/cicemeajmkeaeajhkjgjnlgpilfeppgj) · [Firefox](https://addons.mozilla.org/addon/chatprint-export/) |
 | **TableSnap** | Export HTML & ARIA web tables to real Excel (`.xlsx`) & CSV | [Edge](https://microsoftedge.microsoft.com/addons/detail/pchgkammcmlfhhkedgkjpjcjhejoifnd) · [Firefox](https://addons.mozilla.org/addon/tablesnap-excel-csv/) |
 | **SnapBatch** | Bulk image/SVG downloader & local WebP→PNG/JPG ZIP packer | [Edge](https://microsoftedge.microsoft.com/addons/detail/akigbdmbmpkbmkgookflofkfleneecnj) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/snapbatch-image-downloader/) |
-| **Etsy Tag & Print Size Helper** | Inspect Etsy listing tags, prices & 300 DPI ratio targets | [Chrome](https://chromewebstore.google.com/detail/etsy-tag-print-size-helpe/mbjhmckkdbdfclchbkfjppbjiclmalep) · [Firefox](https://addons.mozilla.org/addon/etsy-tag-print-size-helper/) |
-| **KDP Cover Spine & Margin Calculator** | Instant paperback spine width, bleed & gutter math | [Chrome](https://chromewebstore.google.com/detail/kdp-cover-spine-margin-ca/ihmbilpeiplddeanjmcgnhlchdglndja) · [Firefox](https://addons.mozilla.org/addon/kdp-spine-margin-calculator/) |
+| **Etsy Tag & Print Size Helper** | Inspect Etsy listing tags, prices & 300 DPI ratio targets | [Edge](https://microsoftedge.microsoft.com/addons/detail/ccmehhckcpngogbokhecdpdmjjealoch) · [Chrome](https://chromewebstore.google.com/detail/etsy-tag-print-size-helpe/mbjhmckkdbdfclchbkfjppbjiclmalep) · [Firefox](https://addons.mozilla.org/addon/etsy-tag-print-size-helper/) |
+| **KDP Cover Spine & Margin Calculator** | Instant paperback spine width, bleed & gutter math | [Edge](https://microsoftedge.microsoft.com/addons/detail/ljfpbjkfeciolgendinfemgnbokpifme) · [Chrome](https://chromewebstore.google.com/detail/kdp-cover-spine-margin-ca/ihmbilpeiplddeanjmcgnhlchdglndja) · [Firefox](https://addons.mozilla.org/addon/kdp-spine-margin-calculator/) |
 
 ---
 
