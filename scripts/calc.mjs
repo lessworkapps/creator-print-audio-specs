@@ -143,6 +143,63 @@ export function calcQrPrint({
   };
 }
 
+export function calc1099Nec({
+  amountUsd = 2450,
+  taxClass = 'individual',
+  isLegalOrMedical = false,
+  hasValidTin = true,
+  useLegacy600 = false,
+} = {}) {
+  const specs = loadSpec('irs-1099-nec-2026-specs.json');
+  const legacy = useLegacy600 === true || useLegacy600 === 'true';
+  const legalMed = isLegalOrMedical === true || isLegalOrMedical === 'true';
+  const tinOk = hasValidTin !== false && hasValidTin !== 'false';
+  const thresholdUsd = legacy ? specs.prior_or_state_threshold_usd : specs.federal_threshold_2026_usd;
+  const cls = String(taxClass || 'individual').toUpperCase();
+  const isExemptCorp = (cls === 'C' || cls === 'S' || cls === 'CCORP' || cls === 'SCORP') && !legalMed;
+  const amt = Number(amountUsd) || 0;
+  const reportable = amt >= thresholdUsd && !isExemptCorp;
+  const backupWithholdingRequired = reportable && !tinOk;
+  return {
+    amountUsd: amt,
+    thresholdUsd,
+    taxClass: cls,
+    isLegalOrMedical: legalMed,
+    reportable,
+    status: !reportable ? (isExemptCorp ? 'exempt_corp' : 'below_threshold') : (backupWithholdingRequired ? 'action_needed_missing_tin' : 'filing_ready'),
+    backupWithholdingRate: backupWithholdingRequired ? specs.backup_withholding_rate : 0,
+    filingDueDate: specs.filing_due_date_2026_tax_year,
+  };
+}
+
+export function calcDtmfKey({
+  key = '5',
+  sampleRate = 48000,
+  windowMs = 40,
+} = {}) {
+  const specs = loadSpec('audio-dtmf-redaction-specs.json');
+  const target = String(key || '5').toUpperCase();
+  let r = -1;
+  let c = -1;
+  for (let ri = 0; ri < specs.key_matrix.length; ri++) {
+    const ci = specs.key_matrix[ri].indexOf(target);
+    if (ci >= 0) { r = ri; c = ci; break; }
+  }
+  if (r < 0 || c < 0) throw new Error(`Unknown DTMF key: ${key}`);
+  const sr = Number(sampleRate) || 48000;
+  const wMs = Number(windowMs) || 40;
+  return {
+    key: target,
+    lowHz: specs.low_frequencies_hz[r],
+    highHz: specs.high_frequencies_hz[c],
+    sampleRate: sr,
+    windowSamples: Math.round((sr * wMs) / 1000),
+    bleepToneHz: specs.bleep_tone_hz,
+    bleepLevelDbfs: specs.bleep_level_dbfs,
+    recommendedSafetyCollarMs: specs.recommended_safety_collar_ms,
+  };
+}
+
 function parseFlags(args) {
   const out = {};
   for (let i = 0; i < args.length; i += 2) {
@@ -166,7 +223,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToP
     console.log(JSON.stringify(calcStitch(opts), null, 2));
   } else if (cmd === 'qr') {
     console.log(JSON.stringify(calcQrPrint(opts), null, 2));
+  } else if (cmd === 'nec1099') {
+    console.log(JSON.stringify(calc1099Nec(opts), null, 2));
+  } else if (cmd === 'dtmf') {
+    console.log(JSON.stringify(calcDtmfKey(opts), null, 2));
   } else {
-    console.log('Usage:\n  node scripts/calc.mjs kdp --trimWidthIn 6 --trimHeightIn 9 --pageCount 180 --paperType white\n  node scripts/calc.mjs etsy --widthPx 4800 --heightPx 7200 --frameWidthIn 16 --frameHeightIn 24\n  node scripts/calc.mjs audiobook --totalMinutes 630 --m4bKbps 64 --sourceMp3Kbps 192 --speed 1.5\n  node scripts/calc.mjs stitch --widthStitches 140 --heightStitches 140 --fabricId aida-14 --strands 2\n  node scripts/calc.mjs qr --scanDistanceCm 30 --dpi 300 --hasCenterLogo true');
+    console.log('Usage:\n  node scripts/calc.mjs kdp --trimWidthIn 6 --trimHeightIn 9 --pageCount 180 --paperType white\n  node scripts/calc.mjs etsy --widthPx 4800 --heightPx 7200 --frameWidthIn 16 --frameHeightIn 24\n  node scripts/calc.mjs audiobook --totalMinutes 630 --m4bKbps 64 --sourceMp3Kbps 192 --speed 1.5\n  node scripts/calc.mjs stitch --widthStitches 140 --heightStitches 140 --fabricId aida-14 --strands 2\n  node scripts/calc.mjs qr --scanDistanceCm 30 --dpi 300 --hasCenterLogo true\n  node scripts/calc.mjs nec1099 --amountUsd 2450 --taxClass individual --hasValidTin false\n  node scripts/calc.mjs dtmf --key 5 --sampleRate 48000 --windowMs 40');
   }
 }

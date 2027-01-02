@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "standard": "ISO 14289-1 (PDF/UA-1) / WCAG 2.2 AA",
+  "doj_ada_title_ii_deadlines": {
+    "population_50k_or_more": "2026-04-24",
+    "population_under_50k_and_special_districts": "2027-04-26"
+  },
+  "xmp_identifier": "pdfuaid:part=1",
+  "required_checks": [
+    { "id": "title", "pdf_key": "/Title", "severity": "CRITICAL" },
+    { "id": "display_title", "pdf_key": "/ViewerPreferences /DisplayDocTitle true", "severity": "CRITICAL" },
+    { "id": "lang", "pdf_key": "/Lang (BCP-47)", "severity": "CRITICAL" },
+    { "id": "marked", "pdf_key": "/MarkInfo /Marked true", "severity": "CRITICAL" },
+    { "id": "struct_tree", "pdf_key": "/StructTreeRoot", "severity": "CRITICAL" },
+    { "id": "mcid_streams", "pdf_key": "BDC / EMC /MCID", "severity": "CRITICAL" },
+    { "id": "tabs_order", "pdf_key": "/Tabs /S", "severity": "MAJOR" },
+    { "id": "bookmarks", "pdf_key": "/Outlines", "severity": "MAJOR" },
+    { "id": "figure_alt", "pdf_key": "/Figure /Alt", "severity": "CRITICAL" },
+    { "id": "xmp_pdfua", "pdf_key": "pdfuaid:part>1< + dc:title", "severity": "MAJOR" },
+    { "id": "permissions", "pdf_key": "unencrypted_extractable", "severity": "CRITICAL" }
+  ],
+  "reference_tool": "https://lessworkapps.com/tagfixpdf-web"
+}

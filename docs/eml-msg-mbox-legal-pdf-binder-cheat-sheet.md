@@ -25,6 +25,7 @@ Quick technical reference for attorneys, paralegals, landlords, tax preparers, a
 
 ## 3. Related Offline Tools & Guides
 
+- [MailEvidence Web Studio (Zero-Upload Browser App)](https://lessworkapps.com/mailevidence-web)
 - [MailEvidence Studio (Windows 10/11 Offline Binder)](https://lessworkapps.com/mailevidence)
 - [Convert Outlook MSG to PDF with Attachments Offline](https://lessworkapps.com/convert-outlook-msg-to-pdf-with-attachments-windows)
 - [Convert EML to PDF with Bates Numbering for Discovery](https://lessworkapps.com/convert-eml-to-pdf-bates-numbering-legal-discovery)

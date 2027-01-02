@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "standard": "ITU-T Q.23 DTMF + Offline PCM Redaction",
+  "low_frequencies_hz": [697, 770, 852, 941],
+  "high_frequencies_hz": [1209, 1336, 1477, 1633],
+  "key_matrix": [
+    ["1", "2", "3", "A"],
+    ["4", "5", "6", "B"],
+    ["7", "8", "9", "C"],
+    ["*", "0", "#", "D"]
+  ],
+  "bleep_tone_hz": 1000,
+  "bleep_level_dbfs": -12,
+  "recommended_safety_collar_ms": 80,
+  "recommended_fade_ms": 6,
+  "reference_tool": "https://lessworkapps.com/redactaudio-web"
+}

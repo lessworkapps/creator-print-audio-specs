@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "tax_year": 2026,
+  "filing_due_date_2026_tax_year": "2027-02-01",
+  "federal_threshold_2026_usd": 2000,
+  "prior_or_state_threshold_usd": 600,
+  "backup_withholding_rate": 0.24,
+  "iris_csv_max_rows_per_file": 100,
+  "csv_encoding": "utf-8-no-bom",
+  "tin_digits": 9,
+  "zip5_digits": 5,
+  "exempt_tax_classes": ["C", "S"],
+  "override_services": ["legal", "medical"],
+  "reference_tool": "https://lessworkapps.com/w9sheet-web"
+}

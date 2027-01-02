@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { calcAudiobook, calcEtsyDpi, calcKdpCover, calcQrPrint, calcStitch } from '../scripts/calc.mjs';
+import { calc1099Nec, calcAudiobook, calcDtmfKey, calcEtsyDpi, calcKdpCover, calcQrPrint, calcStitch } from '../scripts/calc.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SPECS_DIR = path.resolve(__dirname, '..', 'specs');
@@ -53,4 +53,24 @@ assert.equal(qr.recommendedEcc, 'H');
 assert.equal(qr.recommendedWidthCm, 3.6);
 assert.equal(qr.minPixelsAtDpi, 426);
 
-console.log('ALL_SPEC_TESTS_PASSED', { kdp: kdp.fullCoverWidthPx300 + 'x' + kdp.fullCoverHeightPx300, etsyDpi: etsy.effectiveDpi, abSavingsPct: ab.savingsPct, stitchCutIn: st.cutWidthIn + 'x' + st.cutHeightIn, qrMinPx: qr.minPixelsAtDpi });
+const necSpec = JSON.parse(readFileSync(path.join(SPECS_DIR, 'irs-1099-nec-2026-specs.json'), 'utf8'));
+assert.equal(necSpec.federal_threshold_2026_usd, 2000);
+assert.equal(necSpec.iris_csv_max_rows_per_file, 100);
+const nec = calc1099Nec({ amountUsd: 2450, taxClass: 'individual', hasValidTin: false });
+assert.equal(nec.reportable, true);
+assert.equal(nec.backupWithholdingRate, 0.24);
+const necCorp = calc1099Nec({ amountUsd: 5000, taxClass: 'S', isLegalOrMedical: false });
+assert.equal(necCorp.reportable, false);
+
+const pdfuaSpec = JSON.parse(readFileSync(path.join(SPECS_DIR, 'pdf-ua-ada-title-ii-specs.json'), 'utf8'));
+assert.equal(pdfuaSpec.doj_ada_title_ii_deadlines.population_under_50k_and_special_districts, '2027-04-26');
+assert.equal(pdfuaSpec.required_checks.length, 11);
+
+const dtmfSpec = JSON.parse(readFileSync(path.join(SPECS_DIR, 'audio-dtmf-redaction-specs.json'), 'utf8'));
+assert.equal(dtmfSpec.low_frequencies_hz.length, 4);
+const dtmf = calcDtmfKey({ key: '5', sampleRate: 48000, windowMs: 40 });
+assert.equal(dtmf.lowHz, 770);
+assert.equal(dtmf.highHz, 1336);
+assert.equal(dtmf.windowSamples, 1920);
+
+console.log('ALL_SPEC_TESTS_PASSED', { kdp: kdp.fullCoverWidthPx300 + 'x' + kdp.fullCoverHeightPx300, etsyDpi: etsy.effectiveDpi, abSavingsPct: ab.savingsPct, stitchCutIn: st.cutWidthIn + 'x' + st.cutHeightIn, qrMinPx: qr.minPixelsAtDpi, nec2026: nec.status, pdfuaChecks: pdfuaSpec.required_checks.length, dtmf5: `${dtmf.lowHz}+${dtmf.highHz}Hz` });
