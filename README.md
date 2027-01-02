@@ -60,11 +60,12 @@ Install directly via Microsoft Store or `winget install --source msstore` (zero 
 
 | Desktop App | Task | Free Tier / One-Time Pro | `winget` / Microsoft Store |
 | :--- | :--- | :--- | :--- |
-| **Audiobook Organizer** | MP3/FLAC/M4A/WAV → chaptered M4B + cover art | Free 30 min / $9.99 once | `winget install --id 9NF51V97PZM8 --source msstore` · [Store](https://apps.microsoft.com/detail/9NF51V97PZM8) |
+| **Audiobook Organizer** | MP3/FLAC/M4A/WAV → chaptered M4B + cover art | Free 30 min / $9.99 once | `winget install --id 9NF51V97PZM8 --source msstore` · [Store](https://apps.microsoft.com/detail/9NF51V97PZM8) · [Web Studio (Mac/Win)](https://lessworkapps.com/audiobook-web) |
 | **StatementSheet Studio** | Bank statement PDF → Excel, CSV, QBO & OFX + OCR | Free 3 pages / $19.99 once | `winget install --id 9NP22M9GL8FP --source msstore` · [Store](https://apps.microsoft.com/detail/9NP22M9GL8FP) |
 | **RedactPDF Studio** | Permanent burned-in PDF redaction & Bates stamp | Free 2 pages / $19.99 once | `winget install --id 9PJ59NVVPS5R --source msstore` · [Store](https://apps.microsoft.com/detail/9PJ59NVVPS5R) |
 | **LocalPDF Studio** | Offline PDF merge, split, compress & AES-256 | Free trial / $9.99 once | `winget install --id 9N24GJ06W2HK --source msstore` · [Store](https://apps.microsoft.com/detail/9N24GJ06W2HK) |
 | **PrintPack Studio** | 1 artwork → 6 Etsy 300 DPI ratios & <20 MB ZIPs | Free 2:3 ratio / $9.99 once | `winget install --id 9N75V2LBZBBQ --source msstore` · [Store](https://apps.microsoft.com/detail/9N75V2LBZBBQ) |
+| **HEIC & RAW Batch Studio** | Batch HEIC/RAW → JPG, PNG, WebP, PDF & strip GPS/EXIF | Free 10 photos / $9.99 once | `winget install --id 9PCX017V6ZHG --source msstore` · [Store](https://apps.microsoft.com/detail/9PCX017V6ZHG) |
 
 See [`winget-manifests/README.md`](winget-manifests/README.md) for direct MSI/ZIP community manifests (`v1.6.0`).
 
@@ -92,10 +93,10 @@ See [`winget-manifests/README.md`](winget-manifests/README.md) for direct MSI/ZI
 | Preview Etsy 4:3 search vs 1:1 mobile crops | [Etsy Listing Image Crop Checker](https://lessworkapps.com/etsy-listing-image-crop-checker) | [FrameMockup Studio](https://lessworkapps.com/framemockup) |
 | Calculate KDP spine width & cover pixels | [KDP Cover Size Calculator](https://lessworkapps.com/kdp-cover-size-calculator) | [PuzzlePack Studio](https://lessworkapps.com/puzzlepack) |
 | Generate free KDP Sudoku practice pages | [Free KDP Sudoku Generator](https://lessworkapps.com/free-kdp-sudoku-generator) | [PuzzlePack Studio](https://lessworkapps.com/puzzlepack) |
-| Estimate audiobook speed & M4B size | [Audiobook Length & M4B Calculator](https://lessworkapps.com/audiobook-length-bitrate-calculator) | [Audiobook Organizer](https://lessworkapps.com/audiobook) |
+| Estimate audiobook speed & M4B size | [Audiobook Length & M4B Calculator](https://lessworkapps.com/audiobook-length-bitrate-calculator) | [Audiobook Web Studio (Mac/Win)](https://lessworkapps.com/audiobook-web) · [Desktop](https://lessworkapps.com/audiobook) |
 | Size cross-stitch fabric & DMC floss skeins | [DMC Cross-Stitch Floss Calculator](https://lessworkapps.com/dmc-cross-stitch-floss-skein-calculator) | [StitchGrid Studio](https://lessworkapps.com/stitchgrid) |
 | Convert bank statement PDFs to Excel/QBO (zero upload) | [StatementSheet Web Studio](https://lessworkapps.com/statementsheet-web) | [StatementSheet Desktop](https://lessworkapps.com/statementsheet) |
-| Scan receipts/invoices to Excel/Schedule C (zero upload) | [ReceiptLedger Web Studio](https://lessworkapps.com/receiptledger-web) | [ReceiptLedger Desktop](https://lessworkapps.com/receiptledger) |
+| Scan receipts/invoices to Excel/Schedule C (zero upload) | [ReceiptSheet Web Studio](https://lessworkapps.com/receiptledger-web) | [ReceiptSheet Desktop](https://lessworkapps.com/receiptledger) |
 | Permanently redact PDFs in browser (zero upload) | [RedactPDF Web Studio](https://lessworkapps.com/redactpdf-web) | [RedactPDF Desktop](https://lessworkapps.com/redactpdf) |
 | Convert EML/MSG/MBOX emails to court PDF binders | [MailEvidence Overview](https://lessworkapps.com/mailevidence) | [MSG to PDF Guide](https://lessworkapps.com/convert-outlook-msg-to-pdf-with-attachments-windows) |
 | Convert HEIC/RAW & strip GPS EXIF offline | [HEIC & RAW Batch Studio](https://lessworkapps.com/heicbatch) | [Strip EXIF Guide](https://lessworkapps.com/remove-gps-location-exif-from-photos-windows) |

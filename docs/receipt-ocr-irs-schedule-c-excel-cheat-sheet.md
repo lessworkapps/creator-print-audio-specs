@@ -30,7 +30,7 @@ Quick reference for freelancers, sole proprietors, and bookkeepers preparing cle
 
 ## 3. Free Browser-Local & Offline Tools
 
-- [ReceiptLedger Web Studio (Zero-Upload Browser Scanner)](https://lessworkapps.com/receiptledger-web)
+- [ReceiptSheet Web Studio (Zero-Upload Browser Scanner)](https://lessworkapps.com/receiptledger-web)
 - [IRS Schedule C Receipt Organization Guide](https://lessworkapps.com/organize-tax-receipts-schedule-c-excel)
 - [Batch Rename Receipts & Invoices Offline](https://lessworkapps.com/batch-rename-receipts-invoices-offline)
-- [ReceiptLedger Studio (Windows 10/11 Desktop)](https://lessworkapps.com/receiptledger)
+- [ReceiptSheet Studio (Windows 10/11 Desktop)](https://lessworkapps.com/receiptledger)

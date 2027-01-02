@@ -19,6 +19,9 @@ winget install --id 9N24GJ06W2HK --source msstore
 
 # PrintPack Studio — 1 Artwork to All 6 Etsy 300 DPI Ratios & <20 MB ZIPs
 winget install --id 9N75V2LBZBBQ --source msstore
+
+# HEIC & RAW Batch Studio — Batch HEIC/RAW to JPG/PNG/PDF & EXIF/GPS Stripper
+winget install --id 9PCX017V6ZHG --source msstore
 ```
 
 ---
